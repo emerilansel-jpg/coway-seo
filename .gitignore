@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# API keys
+*.key
+*.pem
+
+# Node modules
+node_modules/
+
+# Playwright
+.playwright-mcp/
+
+# Mimosa
+.mimosa/
+
+# OS files
+.DS_Store
+Thumbs.db

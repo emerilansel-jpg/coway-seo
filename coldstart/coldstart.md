@@ -83,11 +83,18 @@ Link Score = (Power × 0.40) + (Trust × 0.25) + (Diversity × 0.20) + (Opportun
 - Frontend: HTML statis + Tailwind CSS
 - Total cost: Rp 450rb (domain only)
 
+### API Credentials:
+- **DataForSEO:** Tersimpan di `.env` (DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD)
+- **GitHub:** Tersimpan di `.env` (GITHUB_USER, GITHUB_TOKEN)
+- **Auth Header:** `Basic amRwLWRpYW1vbmQtdGVhbUBqZXRkaWdpdGFscHJvLmNvbTo0OGRjMTRjNGQ5ZjU5YThh`
+
 ### Status:
 - [x] Keyword research
 - [x] Competition analysis
 - [x] SERP analysis
 - [x] Backlink data
+- [x] Link score formula
+- [x] API credentials saved
 - [ ] Build website
 - [ ] Write content
 - [ ] Deploy to Cloudflare Pages
