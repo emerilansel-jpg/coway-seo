@@ -45,7 +45,29 @@
 | cowaystore-id.com | 32 | 31 | 159.1 | 323 | 54.84 | 71.8 |
 | cowayid.id | 2 | 2 | 193.5 | 310 | 67.50 | 62.9 |
 
-### Rank Score Formula (DataForSEO):
+### Link Score Formula:
+
+```
+Link Score = (Power × 0.40) + (Trust × 0.25) + (Diversity × 0.20) + (Opportunity × 0.15)
+```
+
+**Komponen:**
+1. **Power (40%)** = Average DR / 500 — kekuatan domain berdasarkan backlinks
+2. **Trust (25%)** = 1 - (Average Spam Score / 100) — kebersihan backlinks
+3. **Diversity (20%)** = Unique Domains / Total Backlinks — variasi sumber backlinks
+4. **Opportunity (15%)** = Weak Domains di Top 10 / 10 — LowFruits.io style (forum, Q&A, blog kecil)
+
+**Ranking Kompetitor:**
+| # | Domain | Power | Trust | Diversity | Opportunity | Link Score |
+|---|---|---|---|---|---|---|
+| 1 | coway.id | 0.51 | 1.00 | 0.24 | 0.00 | 50% |
+| 2 | cowayofficial.id | 0.39 | 0.73 | 0.42 | 0.00 | 40% |
+| 3 | coway-usa.com | 0.27 | 0.95 | 0.42 | 0.00 | 37% |
+| 4 | cowayjkt.id | 0.32 | 0.59 | 0.88 | 0.00 | 34% |
+| 5 | cowaystore-id.com | 0.32 | 0.45 | 0.97 | 0.00 | 30% |
+| 6 | cowayid.id | 0.39 | 0.33 | 1.00 | 0.00 | 27% |
+
+**DataForSEO Rank Info:**
 - Domain Rank & Page Rank = based on Google PageRank algorithm principle
 - DataForSEO calculates their OWN rank (not from Google)
 - Skala: 0-1000
