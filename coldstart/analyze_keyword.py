@@ -18,7 +18,7 @@ def validate_url(url):
         raise ValueError(f"Host not allowed: {parsed.hostname}")
     return url
 
-def get_serp(keyword, location_code=2380, language_code="id"):
+def get_serp(keyword, location_code=2360, language_code="id"):
     url = validate_url("https://api.dataforseo.com/v3/serp/google/organic/live/advanced")
     payload = [{"keyword": keyword, "location_code": location_code, "language_code": language_code, "device": "desktop", "depth": 10}]
     r = requests.post(url, auth=AUTH, json=payload)
@@ -29,14 +29,14 @@ def get_serp(keyword, location_code=2380, language_code="id"):
 
 def get_backlinks(target, limit=10):
     url = validate_url("https://api.dataforseo.com/v3/backlinks/backlinks/live")
-    payload = [{"target": target, "language_code": "id", "location_code": 2380, "limit": limit}]
+    payload = [{"target": target, "language_code": "id", "location_code": 2360, "limit": limit}]
     r = requests.post(url, auth=AUTH, json=payload)
     data = r.json()
     if data['tasks'] and data['tasks'][0]['result']:
         return data['tasks'][0]['result'][0]
     return None
 
-def get_keywords_data(keyword, location_code=2380):
+def get_keywords_data(keyword, location_code=2360):
     url = validate_url("https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live")
     payload = [{"keyword": keyword, "location_code": location_code, "language_code": "id"}]
     r = requests.post(url, auth=AUTH, json=payload)
